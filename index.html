@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Francis | Portfolio</title>
+<link rel="stylesheet" href="style.css">
+<link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
+<body>
+
+<header>
+  <div class="logo">Francis</div>
+  <nav>
+    <a href="#home" class="active">Home</a>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#work">Work</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<!-- HOME -->
+<section class="home" id="home">
+  <div class="home-content">
+    <h1>Hi,<br>I'm <span>Francis</span><br>Web Developer</h1>
+    <!-- WHATSAPP BUTTON 1 -->
+    <a href="https://wa.me/233597201721?text=Hi%20Bryan,%20I%20saw%20your%20portfolio%20and%20want%20to%20hire%20you" target="_blank" class="btn whatsapp-btn">
+      <i class='bx bxl-whatsapp'></i> Contact on WhatsApp
+    </a>
+    <div class="social">
+      <a href="https://www.tiktok.com/@sky.web69" target="_blank" rel="noopener" aria-label="TikTok"><i class='bx bxl-tiktok'></i></a>
+    </div>
+  </div>
+  <div class="home-img">
+    <div class="bubble">Our website is live on the internet</div>
+    <div class="circle"><img src="./img/portfolio-francis-removebg-preview.png" alt="Francis"></div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="section" id="about">
+  <h2 class="section-title">About</h2>
+  <div class="about-container">
+    <div class="about-img"><img src="./img/about.jpg" alt="web developer illustration"></div>
+    <div class="about-text">
+      <h3>I'm Francis</h3>
+      <p>I got into web developer because I enjoy combining technology with creativity. Over the years, I've worked on many projects, learning and improving my skills along the way.</p>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section class="section" id="skills">
+  <h2 class="section-title">Skills</h2>
+  <div class="skills-container">
+    <div>
+      <h3>Professional Skills</h3>
+      <p style="font-size:13px;color:#666;margin:10px 0 20px;">Crafting exceptional designs through mastery of industry-leading design software.</p>
+      <div class="skill"><div class="skill-name">HTML5 <span>95%</span></div><div class="bar"><div style="width:95%"></div></div></div>
+      <div class="skill"><div class="skill-name">CSS3 <span>85%</span></div><div class="bar"><div style="width:85%"></div></div></div>
+      <div class="skill"><div class="skill-name">JAVASCRIPT <span>65%</span></div><div class="bar"><div style="width:65%"></div></div></div>
+    </div>
+    <div class="skills-img"><img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=400" alt="work"></div>
+  </div>
+</section>
+
+<!-- WORK -->
+<section class="section" id="work">
+  <h2 class="section-title">Work</h2>
+  <div class="work-grid">
+    <div class="work-card"><img src="https://images.unsplash.com/photo-1581291518633-83b4ebd1d83e?w=400"><div class="work-overlay"><h4>web developer</h4></div></div>
+    <div class="work-card"><img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=400"><div class="work-overlay"><h4>software engineer</h4></div></div>
+    <div class="work-card"><img src="./img/Modern Wooden Office Workstation Setup.png"><div class="work-overlay"><h4>Set up Computer</h4></div></div>
+  </div>
+</section>
+
+<!-- CONTACT - NOW SENDS TO WHATSAPP -->
+<section class="section" id="contact">
+  <h2 class="section-title">Contact</h2>
+  <form class="contact-form" id="whatsappForm">
+    <input type="text" id="name" placeholder="Name" required>
+    <input type="email" id="email" placeholder="Email" required>
+    <textarea id="message" placeholder="Your Message" rows="5" required></textarea>
+    <button type="submit" class="btn whatsapp-btn"><i class='bx bxl-whatsapp'></i> Send to WhatsApp</button>
+  </form>
+</section>
+
+<footer>
+  <h3>Francis</h3>
+  <p>© SkywebCode. All rights reserved</p>
+  <!-- FLOATING WHATSAPP BUTTON -->
+  <a href="https://wa.me/233597201721" class="float-whatsapp" target="_blank"><i class='bx bxl-whatsapp'></i></a>
+</footer>
+
+<script src="index.js"></script>
+</body>
+</html>
